@@ -18,6 +18,20 @@ gh skill install thiskevinwang/skills
 - [create-quiz](skills/create-quiz/SKILL.md): Create a quiz and answer key with source citations.
 - [quiz-me](skills/quiz-me/SKILL.md): Learn concepts with one question at a time.
 
+### Leaf
+
+- [leaf](skills/leaf/SKILL.md)
+- [leaf-config](skills/leaf-config/SKILL.md)
+- [leaf-plan](skills/leaf-plan/SKILL.md)
+- [leaf-review](skills/leaf-review/SKILL.md)
+- [leaf-sim](skills/leaf-sim/SKILL.md)
+
+Run `leaf agent setup` to install the skills and configure local review hooks.
+To refresh the repository copies after a Leaf upgrade, run
+`./scripts/sync-leaf-skills.sh` from the repository root. The script exports
+the skills from the installed Leaf CLI. Each skill includes the upstream MIT
+license. [Leaf source](https://github.com/DeepanshuMishraa/leaf/tree/c763a23eb4679aada5d97c614e6702c12228d10b/skills)
+
 ### Principles
 
 These 24 skills use the latest pstack instructions with Codex runtime adaptations. In Codex,

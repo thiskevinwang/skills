@@ -15,8 +15,6 @@ gh skill install thiskevinwang/skills
 ## Available skills
 
 - [go-callgraph](skills/go-callgraph/SKILL.md): Build and display Go call graphs.
-- [create-quiz](skills/create-quiz/SKILL.md): Create a quiz and answer key with source citations.
-- [quiz-me](skills/quiz-me/SKILL.md): Learn concepts with one question at a time.
 - [review-log](skills/review-log/SKILL.md): Keep branch review findings, coverage, and decisions in a terse ledger.
 - [codex-queue-message](skills/codex-queue-message/SKILL.md): Send a message to an existing Codex thread with `codex queue`.
 - [codex-thread-summary](skills/codex-thread-summary/SKILL.md): Get a read-only summary of a Codex thread by forking it.

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Log"
+  short_description: "Track branch review findings and decisions"

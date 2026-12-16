@@ -7,7 +7,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 PORTS = ROOT / "skills/pstack"
 README = ROOT / "README.md"
-SOURCE = "https://github.com/poteto/plugins"
+SOURCE = "https://github.com/cursor/plugins"
 PATH = "pstack/skills"
 
 
@@ -19,7 +19,7 @@ def git(repo, *args, data=None):
 
 def sync(repo):
     readme = README.read_text()
-    pin = re.search(r"poteto/plugins/tree/([0-9a-f]{40})/pstack/skills", readme)
+    pin = re.search(re.escape(SOURCE) + r"/tree/([0-9a-f]{40})/pstack\)", readme)
     if not pin:
         raise SystemExit("Missing upstream revision in README.md")
     old = pin[1]
@@ -37,13 +37,16 @@ def sync(repo):
     if old == new:
         print(f"pstack is up to date at {old[:7]}")
         return
-    if any(p.is_symlink() for p in source.rglob("*")) or any(p.is_symlink() for p in PORTS.rglob("*")):
+    if any(
+        p.is_symlink() for tree in (source, PORTS)
+        for p in tree.rglob("*") if "node_modules" not in p.parts
+    ):
         raise SystemExit("Review symlinks before syncing pstack.")
     patch = git(repo, "diff", "--binary", old, new, "--", PATH)
     if not (repo / "pstack/LICENSE").read_text().startswith("MIT License"):
         raise SystemExit("Review the changed upstream license.")
     shutil.rmtree(source)
-    shutil.copytree(PORTS, source, symlinks=True)
+    shutil.copytree(PORTS, source, ignore=shutil.ignore_patterns("node_modules"))
     git(repo, "add", "-f", "-A", "--", PATH)
     baseline = git(repo, "write-tree").decode().strip()
     if patch:
@@ -72,7 +75,7 @@ def sync(repo):
 
     git(repo, "add", "-f", "-A", "--", PATH)
     delta = git(repo, "diff", "--cached", "--binary", "--relative=" + PATH, baseline, "--", PATH)
-    vendor = rb"^\+.*(?:\bCursor\b|\.cursor/|\bGrok\b|\bCodex\b|subagent_type|AskQuestion|run_in_background|composer-\d|gpt-\d|claude-\w)"
+    vendor = rb"^\+.*(?:\bCursor\b|\.cursor/|\bGrok\b|\bCodex\b|subagent_type|AskQuestion|run_in_background|composer-\d|gpt-\d|claude-\w|gemini-\w|grok-\d)"
     if match := re.search(vendor, delta, re.M):
         print(match[0].decode(errors="replace"))
         raise SystemExit("New agent-specific instructions detected. Review upstream before syncing.")

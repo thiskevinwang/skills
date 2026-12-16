@@ -1,6 +1,7 @@
 ---
 name: bro
 description: Use only when explicitly requested. Restate the last message in plain human language, with no jargon.
+disable-model-invocation: true
 license: MIT
 ---
 

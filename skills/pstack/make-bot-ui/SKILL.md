@@ -4,6 +4,7 @@ description: >-
   Use only when explicitly requested. Use when building a custom UI (page, dashboard, buttons) that should wake a
   bot over a webhook, when the user must provide a webhook sender key, or
   when exposing that UI on Tailscale.
+disable-model-invocation: true
 license: MIT
 ---
 # How to make a bot UI

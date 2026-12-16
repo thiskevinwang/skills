@@ -41,32 +41,56 @@ license. [Leaf source](https://github.com/DeepanshuMishraa/leaf/tree/c763a23eb46
 
 ### pstack
 
-These ports follow [poteto/plugins at 74dd229](https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills).
+These ports follow [cursor/plugins at ddb8f8d](https://github.com/cursor/plugins/tree/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108/pstack).
 Use skill names with your agent’s invocation syntax. Delegation, model selection,
 and history access depend on the tools available in the session.
 
 - [architect](skills/pstack/architect/SKILL.md)
 - [arena](skills/pstack/arena/SKILL.md)
 - [automate-me](skills/pstack/automate-me/SKILL.md)
+- [benchmark-checklist](skills/pstack/benchmark-checklist/SKILL.md)
+- [blast-radius](skills/pstack/blast-radius/SKILL.md)
+- [bro](skills/pstack/bro/SKILL.md)
+- [correct](skills/pstack/correct/SKILL.md)
+- [create-formal-verification-skill](skills/pstack/create-formal-verification-skill/SKILL.md)
+- [create-verification-skill](skills/pstack/create-verification-skill/SKILL.md)
 - [figure-it-out](skills/pstack/figure-it-out/SKILL.md)
 - [how](skills/pstack/how/SKILL.md)
+- [in-your-own-words](skills/pstack/in-your-own-words/SKILL.md)
 - [interrogate](skills/pstack/interrogate/SKILL.md)
+- [ketchup](skills/pstack/ketchup/SKILL.md)
+- [ketchup-video](skills/pstack/ketchup-video/SKILL.md)
+- [maintain-formal-verification-skill](skills/pstack/maintain-formal-verification-skill/SKILL.md)
+- [maintain-verification-skill](skills/pstack/maintain-verification-skill/SKILL.md)
+- [make-bot-ui](skills/pstack/make-bot-ui/SKILL.md)
+- [no-comments](skills/pstack/no-comments/SKILL.md)
+- [no-prose](skills/pstack/no-prose/SKILL.md)
+- [poteto-help](skills/pstack/poteto-help/SKILL.md)
 - [poteto-mode](skills/pstack/poteto-mode/SKILL.md)
+- [recall](skills/pstack/recall/SKILL.md)
 - [reflect](skills/pstack/reflect/SKILL.md)
+- [reframe](skills/pstack/reframe/SKILL.md)
 - [setup-pstack](skills/pstack/setup-pstack/SKILL.md)
+- [sharpen](skills/pstack/sharpen/SKILL.md)
 - [show-me-your-work](skills/pstack/show-me-your-work/SKILL.md)
+- [statechart](skills/pstack/statechart/SKILL.md)
+- [swarm](skills/pstack/swarm/SKILL.md)
 - [tdd](skills/pstack/tdd/SKILL.md)
+- [teach](skills/pstack/teach/SKILL.md)
+- [technical-writing](skills/pstack/technical-writing/SKILL.md)
 - [typescript-best-practices](skills/pstack/typescript-best-practices/SKILL.md)
 - [unslop](skills/pstack/unslop/SKILL.md)
 - [why](skills/pstack/why/SKILL.md)
 
 #### Principles
 
+- [principle-attack-the-premise](skills/pstack/principle-attack-the-premise/SKILL.md)
 - [principle-boundary-discipline](skills/pstack/principle-boundary-discipline/SKILL.md)
 - [principle-build-the-lever](skills/pstack/principle-build-the-lever/SKILL.md)
 - [principle-encode-lessons-in-structure](skills/pstack/principle-encode-lessons-in-structure/SKILL.md)
 - [principle-exhaust-the-design-space](skills/pstack/principle-exhaust-the-design-space/SKILL.md)
 - [principle-experience-first](skills/pstack/principle-experience-first/SKILL.md)
+- [principle-explain-the-number](skills/pstack/principle-explain-the-number/SKILL.md)
 - [principle-fix-root-causes](skills/pstack/principle-fix-root-causes/SKILL.md)
 - [principle-foundational-thinking](skills/pstack/principle-foundational-thinking/SKILL.md)
 - [principle-guard-the-context-window](skills/pstack/principle-guard-the-context-window/SKILL.md)
@@ -74,6 +98,7 @@ and history access depend on the tools available in the session.
 - [principle-make-operations-idempotent](skills/pstack/principle-make-operations-idempotent/SKILL.md)
 - [principle-migrate-callers-then-delete-legacy-apis](skills/pstack/principle-migrate-callers-then-delete-legacy-apis/SKILL.md)
 - [principle-minimize-reader-load](skills/pstack/principle-minimize-reader-load/SKILL.md)
+- [principle-model-the-domain](skills/pstack/principle-model-the-domain/SKILL.md)
 - [principle-never-block-on-the-human](skills/pstack/principle-never-block-on-the-human/SKILL.md)
 - [principle-outcome-oriented-execution](skills/pstack/principle-outcome-oriented-execution/SKILL.md)
 - [principle-prove-it-works](skills/pstack/principle-prove-it-works/SKILL.md)
@@ -81,35 +106,10 @@ and history access depend on the tools available in the session.
 - [principle-separate-before-serializing-shared-state](skills/pstack/principle-separate-before-serializing-shared-state/SKILL.md)
 - [principle-sequence-verifiable-units](skills/pstack/principle-sequence-verifiable-units/SKILL.md)
 - [principle-subtract-before-you-add](skills/pstack/principle-subtract-before-you-add/SKILL.md)
+- [principle-test-behavior-not-implementation](skills/pstack/principle-test-behavior-not-implementation/SKILL.md)
 - [principle-type-system-discipline](skills/pstack/principle-type-system-discipline/SKILL.md)
 
-#### Additional pstack ports
-
-These existing ports are absent from the pinned revision. They retain their
-earlier [Cursor pstack](https://github.com/cursor/plugins/tree/1ba91fc25c0977741dd0e267849e6234b037ed0a/pstack/skills) lineage and MIT licenses.
-
-- [benchmark-checklist](skills/pstack/benchmark-checklist/SKILL.md)
-- [blast-radius](skills/pstack/blast-radius/SKILL.md)
-- [bro](skills/pstack/bro/SKILL.md)
-- [create-verification-skill](skills/pstack/create-verification-skill/SKILL.md)
-- [maintain-verification-skill](skills/pstack/maintain-verification-skill/SKILL.md)
-- [make-bot-ui](skills/pstack/make-bot-ui/SKILL.md)
-- [no-comments](skills/pstack/no-comments/SKILL.md)
-- [principle-attack-the-premise](skills/pstack/principle-attack-the-premise/SKILL.md)
-- [principle-explain-the-number](skills/pstack/principle-explain-the-number/SKILL.md)
-- [principle-model-the-domain](skills/pstack/principle-model-the-domain/SKILL.md)
-- [principle-test-behavior-not-implementation](skills/pstack/principle-test-behavior-not-implementation/SKILL.md)
-- [recall](skills/pstack/recall/SKILL.md)
-- [statechart](skills/pstack/statechart/SKILL.md)
-- [swarm](skills/pstack/swarm/SKILL.md)
-- [teach](skills/pstack/teach/SKILL.md)
-- [technical-writing](skills/pstack/technical-writing/SKILL.md)
-
-`statechart` includes its launcher, checker, and test corpus. The launcher needs
-Node 22.18 to 22.x, Node 23.6 or later, Bun 1.1.5 or later, or Deno 2.0 or later.
-The checker needs TLC and Java. It installs pinned versions through `mise` when
-available, or reads `TLA2TOOLS` and `JAVA` for an existing installation. See
-[the statechart instructions](skills/pstack/statechart/SKILL.md) for details.
+See [statechart](skills/pstack/statechart/SKILL.md) for TLA+ and Lean 4 setup.
 
 ### Thermos
 
